@@ -22,11 +22,11 @@ namespace CloudberryKingdom
             AppDomain.CurrentDomain.FirstChanceException += new EventHandler<System.Runtime.ExceptionServices.FirstChanceExceptionEventArgs>(CurrentDomain_FirstChanceException);
 #endif
 
-#if GAME
+//#if GAME
             using (XnaGameClass game = new XnaGameClass())
-#else
-            using (Game_Editor game = new Game_Editor())            
-#endif
+//#else
+//            using (Game_Editor game = new Game_Editor())
+//#endif
             {
                 game.Run();
             }

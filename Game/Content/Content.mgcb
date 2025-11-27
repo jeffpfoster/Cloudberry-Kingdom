@@ -1,0 +1,4480 @@
+
+#----------------------------- Global Properties ----------------------------#
+
+/outputDir:bin/$(Platform)
+/intermediateDir:obj/$(Platform)
+/platform:DesktopGL
+/config:
+/profile:Reach
+/compress:False
+
+#-------------------------------- References --------------------------------#
+
+
+#---------------------------------- Content ---------------------------------#
+
+# TODO: Add content from ContentPC/Content.contentproj
+#begin ../ContentPC/Art/Bob/FacialHair/Moustache_Brown.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/FacialHair/Moustache_Brown.dds
+
+#begin ../ContentPC/Art/Characters/Berries/Poses/cb_surprised.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Characters/Berries/Poses/cb_surprised.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Door/door_castle_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Door/door_castle_1.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Door/door_castle_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Door/door_castle_2.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Door/Wall_Castle.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Door/Wall_Castle.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Pillars/Pillar_Castle_1000.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Pillars/Pillar_Castle_1000.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Pillars/Pillar_Castle_600.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Pillars/Pillar_Castle_600.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Door/door_cave_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Door/door_cave_1.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Door/door_cave_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Door/door_cave_2.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Door/Wall_Cave.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Door/Wall_Cave.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Door/door_cloud_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Door/door_cloud_1.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Door/door_cloud_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Door/door_cloud_2.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Door/Wall_Cloud.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Door/Wall_Cloud.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Pillars/Pillar_Cloud_1000.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Pillars/Pillar_Cloud_1000.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Pillars/Pillar_Cloud_600.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Pillars/Pillar_Cloud_600.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/hat_fedora.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/hat_fedora.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/hat_halo.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/hat_halo.dds
+
+#begin ../ContentPC/Art/Menu/CustomLevel/Length.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/CustomLevel/Length.dds
+
+#begin ../ContentPC/Art/Menu/CustomLevel/LengthBack.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/CustomLevel/LengthBack.dds
+
+#begin ../ContentPC/Shaders/BasicEffect.fx
+/importer:EffectImporter
+/processor:EffectProcessor
+/build:../ContentPC/Shaders/BasicEffect.fx
+
+#begin ../ContentPC/Shaders/Circle.fx
+/importer:EffectImporter
+/processor:EffectProcessor
+/build:../ContentPC/Shaders/Circle.fx
+
+#begin ../ContentPC/Shaders/FireballEffect.fx
+/importer:EffectImporter
+/processor:EffectProcessor
+/build:../ContentPC/Shaders/FireballEffect.fx
+
+#begin ../ContentPC/Shaders/NoTexture.fx
+/importer:EffectImporter
+/processor:EffectProcessor
+/build:../ContentPC/Shaders/NoTexture.fx
+
+#begin ../ContentPC/Shaders/Lava.fx
+/importer:EffectImporter
+/processor:EffectProcessor
+/build:../ContentPC/Shaders/Lava.fx
+
+#begin ../ContentPC/Shaders/LightMap.fx
+/importer:EffectImporter
+/processor:EffectProcessor
+/build:../ContentPC/Shaders/LightMap.fx
+
+#begin ../ContentPC/Shaders/LightSource.fx
+/importer:EffectImporter
+/processor:EffectProcessor
+/build:../ContentPC/Shaders/LightSource.fx
+
+#begin ../ContentPC/Shaders/Paint_SpriteBatch.fx
+/importer:EffectImporter
+/processor:EffectProcessor
+/build:../ContentPC/Shaders/Paint_SpriteBatch.fx
+
+#begin ../ContentPC/Shaders/BwEffect.fx
+/importer:EffectImporter
+/processor:EffectProcessor
+/build:../ContentPC/Shaders/BwEffect.fx
+
+#begin ../ContentPC/Shaders/Hsl_Green.fx
+/importer:EffectImporter
+/processor:EffectProcessor
+/build:../ContentPC/Shaders/Hsl_Green.fx
+
+#begin ../ContentPC/Shaders/Hsl.fx
+/importer:EffectImporter
+/processor:EffectProcessor
+/build:../ContentPC/Shaders/Hsl.fx
+
+#begin ../ContentPC/Shaders/Window.fx
+/importer:EffectImporter
+/processor:EffectProcessor
+/build:../ContentPC/Shaders/Window.fx
+
+#begin ../ContentPC/Art/Menu/Dot_Empty.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Dot_Empty.dds
+
+#begin ../ContentPC/Art/Menu/Dot_Full.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Dot_Full.dds
+
+#begin ../ContentPC/Art/Title/TradeMarkSymbol.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Title/TradeMarkSymbol.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/A_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/A_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/Backspace_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/Backspace_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/B_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/B_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/C_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/C_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/D_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/D_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/Enter_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/Enter_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/Esc_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/Esc_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/E_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/E_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/F_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/F_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/G_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/G_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/H_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/H_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/I_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/I_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/J_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/J_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/K_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/K_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/LeftRight_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/LeftRight_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/L_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/L_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/M_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/M_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/N_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/N_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/O_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/O_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/P_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/P_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/Q_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/Q_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/R_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/R_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/Space_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/Space_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/S_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/S_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/T_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/T_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/Up_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/Up_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/U_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/U_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/V_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/V_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/W_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/W_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/X_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/X_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/Y_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/Y_Key.dds
+
+#begin ../ContentPC/Art/Buttons/Keyboard/Z_Key.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Keyboard/Z_Key.dds
+
+#begin ../ContentPC/Art/default.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/default.dds
+
+#begin ../ContentPC/Art/Buttons/Xbox_360/Xbox_A.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Xbox_360/Xbox_A.dds
+
+#begin ../ContentPC/Art/Buttons/Xbox_360/Xbox_B.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Xbox_360/Xbox_B.dds
+
+#begin ../ContentPC/Art/Buttons/Xbox_360/Xbox_Dir.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Xbox_360/Xbox_Dir.dds
+
+#begin ../ContentPC/Art/Buttons/Xbox_360/Xbox_LB.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Xbox_360/Xbox_LB.dds
+
+#begin ../ContentPC/Art/Buttons/Xbox_360/Xbox_X.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Xbox_360/Xbox_X.dds
+
+#begin ../ContentPC/Art/Buttons/Xbox_360/Xbox_Y.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Xbox_360/Xbox_Y.dds
+
+#begin ../ContentPC/Art/Buttons/Xbox_360/Xbox_RB.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Buttons/Xbox_360/Xbox_RB.dds
+
+#begin ../ContentPC/Art/Cursor/Mouse.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Cursor/Mouse.dds
+
+#begin ../ContentPC/Art/Characters/Berries/Poses/MascotSmall.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Characters/Berries/Poses/MascotSmall.dds
+
+#begin ../ContentPC/Fonts/Grobold_Chinese.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Fonts/Grobold_Chinese.dds
+
+#begin ../ContentPC/Fonts/Grobold_Korean.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Fonts/Grobold_Korean.dds
+
+#begin ../ContentPC/Art/Cursor/LeftClick_Icon.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Cursor/LeftClick_Icon.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Door/Door_Terrace_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Door/Door_Terrace_1.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Door/Door_Terrace_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Door/Door_Terrace_2.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Door/wall_terrace.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Door/wall_terrace.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Blob/Blob_Anders_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Blob/Blob_Anders_1.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Blob/Blob_Anders_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Blob/Blob_Anders_2.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Bouncy_Block/Bouncy_Anders_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Bouncy_Block/Bouncy_Anders_1.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Bouncy_Block/Bouncy_Anders_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Bouncy_Block/Bouncy_Anders_2.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Cloud/Cloud_Anders.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Cloud/Cloud_Anders.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Elevator/Elevator_Anders.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Elevator/Elevator_Anders.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Falling_Block/Fblock_Anders_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Falling_Block/Fblock_Anders_1.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Falling_Block/Fblock_Anders_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Falling_Block/Fblock_Anders_2.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Falling_Block/Fblock_Anders_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Falling_Block/Fblock_Anders_3.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Falling_Block/Fblock_Anders_4.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Falling_Block/Fblock_Anders_4.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Firespinner/Firespinner_Flame_Anders.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Firespinner/Firespinner_Flame_Anders.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Floater/Floater_Chain_Anders.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Floater/Floater_Chain_Anders.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Floater/Floater_Spikey_Anders_v1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Floater/Floater_Spikey_Anders_v1.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Floater/Floater_Spikey_Anders_v2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Floater/Floater_Spikey_Anders_v2.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Ghost_Block/Ghostblock_Anders.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Ghost_Block/Ghostblock_Anders.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Laser/Laser_Anders.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Laser/Laser_Anders.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Moving_Block/Movingblock_Anders_135.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Moving_Block/Movingblock_Anders_135.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Moving_Block/MovingBlock_Anders_190.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Moving_Block/MovingBlock_Anders_190.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Moving_Block/MovingBlock_Anders_40.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Moving_Block/MovingBlock_Anders_40.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Moving_Block/MovingBlock_Anders_80.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Moving_Block/MovingBlock_Anders_80.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Spike/Spike_Anders.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Spike/Spike_Anders.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Spike/Spike_Base_Anders.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Obstacles/Spike/Spike_Base_Anders.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Pillars/pillar_terrace_200.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Pillars/pillar_terrace_200.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Pillars/pillar_terrace_70.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Pillars/pillar_terrace_70.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Background/Terrace_Background.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Background/Terrace_Background.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Background/Terrace_Cloud1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Background/Terrace_Cloud1.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Background/Terrace_Cloud2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Background/Terrace_Cloud2.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Background/Terrace_Cloud3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Background/Terrace_Cloud3.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Background/Terrace_Cloud4.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Background/Terrace_Cloud4.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Background/Terrace_Cloud5.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Background/Terrace_Cloud5.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Background/Terrace_Cloud6.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Background/Terrace_Cloud6.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Background/Terrace_Hill_Large.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Background/Terrace_Hill_Large.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Background/Terrace_Hill_Medium.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Background/Terrace_Hill_Medium.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Terrace/Background/Terrace_Hill_Small.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Terrace/Background/Terrace_Hill_Small.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Dungeon/Background/Dungeon_Background.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Dungeon/Background/Dungeon_Background.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Dungeon/Background/Dungeon_Halberd.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Dungeon/Background/Dungeon_Halberd.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Dungeon/Background/Dungeon_Smoke.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Dungeon/Background/Dungeon_Smoke.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Dungeon/Background/Dungeon_Smoke_Thick.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Dungeon/Background/Dungeon_Smoke_Thick.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Dungeon/Background/Dungeon_Window1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Dungeon/Background/Dungeon_Window1.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Dungeon/Background/Dungeon_Window2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Dungeon/Background/Dungeon_Window2.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Dungeon/Door/Door_Dungeon_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Dungeon/Door/Door_Dungeon_1.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Dungeon/Door/Door_Dungeon_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Dungeon/Door/Door_Dungeon_2.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Dungeon/Door/wall_dungeon.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Dungeon/Door/wall_dungeon.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Dungeon/Pillars/pillar_dungeon_100.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Dungeon/Pillars/pillar_dungeon_100.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Dungeon/Pillars/pillar_dungeon_150.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Dungeon/Pillars/pillar_dungeon_150.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Dungeon/Pillars/pillar_dungeon_250.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Dungeon/Pillars/pillar_dungeon_250.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Dungeon/Pillars/pillar_dungeon_300.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Dungeon/Pillars/pillar_dungeon_300.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Dungeon/Pillars/pillar_dungeon_60.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Dungeon/Pillars/pillar_dungeon_60.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Palace/Background/Palace_Background.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Palace/Background/Palace_Background.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Palace/Background/Palace_BPillar.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Palace/Background/Palace_BPillar.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Palace/Background/Palace_ChandalierNoChain_Blurred.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Palace/Background/Palace_ChandalierNoChain_Blurred.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Palace/Background/Palace_Chandelier_Blurred.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Palace/Background/Palace_Chandelier_Blurred.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Palace/Background/Palace_Window.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Palace/Background/Palace_Window.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Palace/Background/Portraits/Palace_Portrait1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Palace/Background/Portraits/Palace_Portrait1.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Palace/Background/Portraits/Palace_Portrait2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Palace/Background/Portraits/Palace_Portrait2.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Palace/Background/Portraits/Palace_Portrait3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Palace/Background/Portraits/Palace_Portrait3.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Palace/Background/Portraits/Palace_Portrait4.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Palace/Background/Portraits/Palace_Portrait4.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Palace/Background/Portraits/Palace_Portrait5.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Palace/Background/Portraits/Palace_Portrait5.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Palace/Background/Portraits/Palace_Portrait6.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Palace/Background/Portraits/Palace_Portrait6.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Palace/Door/Door_Palace_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Palace/Door/Door_Palace_1.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Palace/Door/Door_Palace_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Palace/Door/Door_Palace_2.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Palace/Door/wall_palace.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Palace/Door/wall_palace.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Palace/Pillars/pillar_palace_100.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Palace/Pillars/pillar_palace_100.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Palace/Pillars/pillar_palace_150.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Palace/Pillars/pillar_palace_150.dds
+
+#begin ../ContentPC/Art/Environments/Anders__Palace/Pillars/pillar_palace_50.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Anders__Palace/Pillars/pillar_palace_50.dds
+
+#begin ../ContentPC/Art/Menu/TitleScreen/CloudberryKingdomTitle.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/TitleScreen/CloudberryKingdomTitle.dds
+
+#begin ../ContentPC/Art/Menu/TitleScreen/TitleScreen_Background.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/TitleScreen/TitleScreen_Background.dds
+
+#begin ../ContentPC/Art/Menu/TitleScreen/TitleScreen_Left.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/TitleScreen/TitleScreen_Left.dds
+
+#begin ../ContentPC/Art/Menu/TitleScreen/TitleScreen_Right.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/TitleScreen/TitleScreen_Right.dds
+
+#begin ../ContentPC/Art/Menu/Backplates/BigBox.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Backplates/BigBox.dds
+
+#begin ../ContentPC/Art/Menu/Backplates/CharSelectPanels.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Backplates/CharSelectPanels.dds
+
+#begin ../ContentPC/Art/Menu/Backplates/MediumBox.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Backplates/MediumBox.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/Hats_Ah_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/Hats_Ah_1.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/Hats_Ah_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/Hats_Ah_2.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/Hats_Ah_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/Hats_Ah_3.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/Hats_Ah_4.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/Hats_Ah_4.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/Hats_Ah_5.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/Hats_Ah_5.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/Hats_Ah_6.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/Hats_Ah_6.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/Hats_Ah_7.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/Hats_Ah_7.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/Hats_Ah_8.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/Hats_Ah_8.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/Hats_Ah_9.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/Hats_Ah_9.dds
+
+#begin ../ContentPC/Shaders/Shell.fx
+/importer:EffectImporter
+/processor:EffectProcessor
+/build:../ContentPC/Shaders/Shell.fx
+
+#begin ../ContentPC/White.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/White.dds
+
+#begin ../ContentPC/Shaders/Paint.fx
+/importer:EffectImporter
+/processor:EffectProcessor
+/build:../ContentPC/Shaders/Paint.fx
+
+#begin ../ContentPC/Circle.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Circle.dds
+
+#begin ../ContentPC/Whinney.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Whinney.wav
+
+#begin ../ContentPC/Sound/Checkpoint.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/Checkpoint.wav
+
+#begin ../ContentPC/Sound/Coin.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/Coin.wav
+
+#begin ../ContentPC/Sound/Death_Chime.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/Death_Chime.wav
+
+#begin ../ContentPC/Sound/Door_Opening.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/Door_Opening.wav
+
+#begin ../ContentPC/Sound/Door_Slamming.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/Door_Slamming.wav
+
+#begin ../ContentPC/Sound/Jetpack.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/Jetpack.wav
+
+#begin ../ContentPC/Sound/Jump.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/Jump.wav
+
+#begin ../ContentPC/Sound/Menu_Back.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/Menu_Back.wav
+
+#begin ../ContentPC/Sound/Menu_Hover.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/Menu_Hover.wav
+
+#begin ../ContentPC/Sound/Menu_Tick.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/Menu_Tick.wav
+
+#begin ../ContentPC/Sound/BoxHero_Land.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/BoxHero_Land.wav
+
+#begin ../ContentPC/Sound/Menu_Select.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/Menu_Select.wav
+
+#begin ../ContentPC/Sound/Record_Scratch.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/Record_Scratch.wav
+
+#begin ../ContentPC/Sound/Blob_Squish.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/Blob_Squish.wav
+
+#begin ../ContentPC/Music/Happy^James_Stant.wma
+/importer:WmaImporter
+/processor:SongProcessor
+/build:../ContentPC/Music/Happy^James_Stant.wma
+
+#begin ../ContentPC/Sound/Pop_1.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/Pop_1.wav
+
+#begin ../ContentPC/Sound/Pop_2.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/Pop_2.wav
+
+#begin ../ContentPC/Sound/Pop_3.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/Pop_3.wav
+
+#begin ../ContentPC/Smooth.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Smooth.dds
+
+#begin ../ContentPC/Transparent.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Transparent.dds
+
+#begin ../ContentPC/Sound/BouncyBlock_Bounce.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/BouncyBlock_Bounce.wav
+
+#begin ../ContentPC/Sound/BoxHero_Jump.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/BoxHero_Jump.wav
+
+#begin ../ContentPC/Sound/DoubleJump.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/DoubleJump.wav
+
+#begin ../ContentPC/Sound/DustCloud_Explode.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/DustCloud_Explode.wav
+
+#begin ../ContentPC/Music/140_Mph_in_the_Fog^Blind_Digital.wma
+/importer:WmaImporter
+/processor:SongProcessor
+/build:../ContentPC/Music/140_Mph_in_the_Fog^Blind_Digital.wma
+
+#begin ../ContentPC/Music/Blue_Chair^Blind_Digital.wma
+/importer:WmaImporter
+/processor:SongProcessor
+/build:../ContentPC/Music/Blue_Chair^Blind_Digital.wma
+
+#begin ../ContentPC/Music/Evidence^Blind_Digital.wma
+/importer:WmaImporter
+/processor:SongProcessor
+/build:../ContentPC/Music/Evidence^Blind_Digital.wma
+
+#begin ../ContentPC/Music/Get_a_Grip^Peacemaker.wma
+/importer:WmaImporter
+/processor:SongProcessor
+/build:../ContentPC/Music/Get_a_Grip^Peacemaker.wma
+
+#begin ../ContentPC/Music/Nero%27s_Law^Peacemaker.wma
+/importer:WmaImporter
+/processor:SongProcessor
+/build:../ContentPC/Music/Nero%27s_Law^Peacemaker.wma
+
+#begin ../ContentPC/Music/Ripcurl^Blind_Digital.wma
+/importer:WmaImporter
+/processor:SongProcessor
+/build:../ContentPC/Music/Ripcurl^Blind_Digital.wma
+
+#begin ../ContentPC/Music/The_Fat_is_in_the_Fire^Peacemaker.wma
+/importer:WmaImporter
+/processor:SongProcessor
+/build:../ContentPC/Music/The_Fat_is_in_the_Fire^Peacemaker.wma
+
+#begin ../ContentPC/Music/The_Heavens_Opened^Peacemaker.wma
+/importer:WmaImporter
+/processor:SongProcessor
+/build:../ContentPC/Music/The_Heavens_Opened^Peacemaker.wma
+
+#begin ../ContentPC/Sound/Piece_Explosion_Small.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/Piece_Explosion_Small.wav
+
+#begin ../ContentPC/Sound/jump5.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/jump5.wav
+
+#begin ../ContentPC/Sound/Bash.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/Bash.wav
+
+#begin ../ContentPC/Music/Tidy_Up^Peacemaker.wma
+/importer:WmaImporter
+/processor:SongProcessor
+/build:../ContentPC/Music/Tidy_Up^Peacemaker.wma
+
+#begin ../ContentPC/Music/Writer%27s_Block^Peacemaker.wma
+/importer:WmaImporter
+/processor:SongProcessor
+/build:../ContentPC/Music/Writer%27s_Block^Peacemaker.wma
+
+#begin ../ContentPC/Music/House^Blind_Digital.wma
+/importer:WmaImporter
+/processor:SongProcessor
+/build:../ContentPC/Music/House^Blind_Digital.wma
+
+#begin ../ContentPC/Art/Characters/Berries/Poses/cb_crying.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Characters/Berries/Poses/cb_crying.dds
+
+#begin ../ContentPC/Art/Characters/Berries/Poses/cb_enthusiastic.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Characters/Berries/Poses/cb_enthusiastic.dds
+
+#begin ../ContentPC/Art/Menu/directionarrow.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/directionarrow.dds
+
+#begin ../ContentPC/Art/Effects/Fire.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Effects/Fire.dds
+
+#begin ../ContentPC/Art/Effects/Fireball.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Effects/Fireball.dds
+
+#begin ../ContentPC/Art/Effects/Pop.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Effects/Pop.dds
+
+#begin ../ContentPC/Art/Effects/Smoke2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Effects/Smoke2.dds
+
+#begin ../ContentPC/Art/Old_Art_Holdover/FallingBlock4Cape.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Old_Art_Holdover/FallingBlock4Cape.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/HatPic_Horns.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/HatPic_Horns.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/hat_antlers.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/hat_antlers.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/hat_arrow.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/hat_arrow.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/hat_bag.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/hat_bag.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/hat_beard.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/hat_beard.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/hat_brain.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/hat_brain.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/hat_bunny.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/hat_bunny.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/hat_cone.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/hat_cone.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/hat_disguise.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/hat_disguise.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/hat_gosu.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/hat_gosu.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/hat_knight.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/hat_knight.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/hat_miner.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/hat_miner.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/hat_pirate.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/hat_pirate.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/hat_pope.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/hat_pope.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/hat_pumkin.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/hat_pumkin.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/hat_rastafari.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/hat_rastafari.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/hat_rice.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/hat_rice.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/hat_robinhood.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/hat_robinhood.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/hat_santa.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/hat_santa.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/hat_sombrero.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/hat_sombrero.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/hat_tiki.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/hat_tiki.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/hat_tophat.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/hat_tophat.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/hat_viking.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/hat_viking.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/hat_wizard.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/hat_wizard.dds
+
+#begin ../ContentPC/Art/Menu/Icons/Upgrades/CeilingIcon.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Icons/Upgrades/CeilingIcon.dds
+
+#begin ../ContentPC/Art/Menu/Icons/Upgrades/Dodge.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Icons/Upgrades/Dodge.dds
+
+#begin ../ContentPC/Art/Menu/Icons/Upgrades/Jump.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Icons/Upgrades/Jump.dds
+
+#begin ../ContentPC/Art/Menu/Icons/Upgrades/SpeedIcon.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Icons/Upgrades/SpeedIcon.dds
+
+#begin ../ContentPC/Art/Menu/Replay_GUI/End.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Replay_GUI/End.dds
+
+#begin ../ContentPC/Art/Menu/Replay_GUI/Paused.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Replay_GUI/Paused.dds
+
+#begin ../ContentPC/Art/Menu/Score/Score_Screen.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Score/Score_Screen.dds
+
+#begin ../ContentPC/Art/Menu/Score/WidePlaque.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Score/WidePlaque.dds
+
+#begin ../ContentPC/Art/Menu/Widgets/ListSelect/ListLeftArrow.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Widgets/ListSelect/ListLeftArrow.dds
+
+#begin ../ContentPC/Art/Menu/Widgets/ListSelect/ListRightArrow.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Widgets/ListSelect/ListRightArrow.dds
+
+#begin ../ContentPC/Art/Menu/Widgets/Slider/menuslider_bar.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Widgets/Slider/menuslider_bar.dds
+
+#begin ../ContentPC/Art/Menu/Widgets/Slider/menuslider_slider.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Widgets/Slider/menuslider_slider.dds
+
+#begin ../ContentPC/Art/LoadScreen_Level/LoadingStrip.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/LoadScreen_Level/LoadingStrip.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/TestHat.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/TestHat.dds
+
+#begin ../ContentPC/Art/Coins/coin_blue.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/coin_blue.dds
+
+#begin ../ContentPC/Art/Bob/Accesories/cart.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Accesories/cart.dds
+
+#begin ../ContentPC/Art/Bob/Accesories/Castle_jet_pack.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Accesories/Castle_jet_pack.dds
+
+#begin ../ContentPC/Art/Bob/Wheelie/Bob_Wheel_0000.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Wheelie/Bob_Wheel_0000.dds
+
+#begin ../ContentPC/Art/Bob/Accesories/BoxAlone.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Accesories/BoxAlone.dds
+
+#begin ../ContentPC/Art/Bob/FacialHair/Beard_Super.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/FacialHair/Beard_Super.dds
+
+#begin ../ContentPC/Art/Menu/Icons/Hero/HeroIcon_Double.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Icons/Hero/HeroIcon_Double.dds
+
+#begin ../ContentPC/Art/Menu/Icons/Hero/HeroIcon_Phase.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Icons/Hero/HeroIcon_Phase.dds
+
+#begin ../ContentPC/Art/Menu/Backplates/backplate_1080x840.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Backplates/backplate_1080x840.dds
+
+#begin ../ContentPC/Art/Menu/Backplates/backplate_1500x900.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Backplates/backplate_1500x900.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Blob/Blob_Castle_v1_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Blob/Blob_Castle_v1_1.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Blob/Blob_Castle_v1_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Blob/Blob_Castle_v1_2.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Blob/Blob_Castle_v1_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Blob/Blob_Castle_v1_3.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Blob/Blob_Castle_v1_4.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Blob/Blob_Castle_v1_4.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Bouncy_Block/Bouncy_Castle_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Bouncy_Block/Bouncy_Castle_1.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Bouncy_Block/Bouncy_Castle_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Bouncy_Block/Bouncy_Castle_2.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Bouncy_Block/Bouncy_Castle_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Bouncy_Block/Bouncy_Castle_3.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Cloud/Cloud_Castle.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Cloud/Cloud_Castle.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Elevator/Elevator_Castle_135.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Elevator/Elevator_Castle_135.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Elevator/Elevator_Castle_190.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Elevator/Elevator_Castle_190.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Elevator/Elevator_Castle_40.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Elevator/Elevator_Castle_40.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Elevator/Elevator_Castle_80.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Elevator/Elevator_Castle_80.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Falling_Block/Fblock_Castle_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Falling_Block/Fblock_Castle_1.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Falling_Block/Fblock_Castle_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Falling_Block/Fblock_Castle_2.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Falling_Block/Fblock_Castle_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Falling_Block/Fblock_Castle_3.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Firespinner/Firespinner_Base_Castle_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Firespinner/Firespinner_Base_Castle_2.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Firespinner/Firespinner_Flame_Castle_v1_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Firespinner/Firespinner_Flame_Castle_v1_1.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Firespinner/Firespinner_Flame_Castle_v1_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Firespinner/Firespinner_Flame_Castle_v1_2.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Firespinner/Firespinner_Flame_Castle_v1_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Firespinner/Firespinner_Flame_Castle_v1_3.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Firespinner/Firespinner_Flame_Castle_v1_4.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Firespinner/Firespinner_Flame_Castle_v1_4.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Floater/Floater_Buzzsaw_Yellow_Castle.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Floater/Floater_Buzzsaw_Yellow_Castle.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Floater/Floater_Chain_Castle.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Floater/Floater_Chain_Castle.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Floater/Floater_Spikey_Castle_v1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Floater/Floater_Spikey_Castle_v1.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Floater/Floater_Spikey_Castle_v2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Floater/Floater_Spikey_Castle_v2.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Flow/Flow_Castle_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Flow/Flow_Castle_1.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Flow/Flow_Castle_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Flow/Flow_Castle_2.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Flow/Flow_Castle_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Flow/Flow_Castle_3.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Ghost_Block/Ghostblock_Castle.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Ghost_Block/Ghostblock_Castle.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Moving_Block/Movingblock_Castle.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Moving_Block/Movingblock_Castle.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Moving_Block/Movingblock_Castle_135.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Moving_Block/Movingblock_Castle_135.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Moving_Block/Movingblock_Castle_190.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Moving_Block/Movingblock_Castle_190.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Moving_Block/Movingblock_Castle_40.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Moving_Block/Movingblock_Castle_40.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Moving_Block/Movingblock_Castle_80.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Moving_Block/Movingblock_Castle_80.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Serpent/Serpent_Castle_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Serpent/Serpent_Castle_1.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Serpent/Serpent_Castle_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Serpent/Serpent_Castle_2.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Serpent/Serpent_Fish_Castle_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Serpent/Serpent_Fish_Castle_1.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Serpent/Serpent_Fish_Castle_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Serpent/Serpent_Fish_Castle_2.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Spike/spike_base_castle.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Spike/spike_base_castle.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Spike/Spike_Castle.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Spike/Spike_Castle.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Pillars/Pillar_Castle_100.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Pillars/Pillar_Castle_100.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Pillars/Pillar_Castle_150.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Pillars/Pillar_Castle_150.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Pillars/Pillar_Castle_250.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Pillars/Pillar_Castle_250.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Pillars/Pillar_Castle_300.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Pillars/Pillar_Castle_300.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Pillars/Pillar_Castle_50.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Pillars/Pillar_Castle_50.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Blob/Blob_Cave_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Blob/Blob_Cave_1.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Blob/Blob_Cave_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Blob/Blob_Cave_2.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Blob/Blob_Cave_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Blob/Blob_Cave_3.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Blob/Blob_Cave_4.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Blob/Blob_Cave_4.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Bouncy_Block/Bouncy_Cave_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Bouncy_Block/Bouncy_Cave_1.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Bouncy_Block/Bouncy_Cave_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Bouncy_Block/Bouncy_Cave_2.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Bouncy_Block/Bouncy_Cave_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Bouncy_Block/Bouncy_Cave_3.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Cloud/Cloud_Cave.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Cloud/Cloud_Cave.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Elevator/Elevator_Cave_135.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Elevator/Elevator_Cave_135.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Elevator/Elevator_Cave_190.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Elevator/Elevator_Cave_190.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Elevator/Elevator_Cave_40.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Elevator/Elevator_Cave_40.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Elevator/Elevator_Cave_80.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Elevator/Elevator_Cave_80.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Falling_Block/Fblock_Cave_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Falling_Block/Fblock_Cave_1.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Falling_Block/Fblock_Cave_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Falling_Block/Fblock_Cave_2.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Falling_Block/Fblock_Cave_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Falling_Block/Fblock_Cave_3.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Floater/Floater_Chain_Cave.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Floater/Floater_Chain_Cave.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Floater/Floater_Rope_Cave.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Floater/Floater_Rope_Cave.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Floater/Floater_Spikey_Cave.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Floater/Floater_Spikey_Cave.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Flow/Flow_Cave_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Flow/Flow_Cave_1.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Flow/Flow_Cave_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Flow/Flow_Cave_2.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Flow/Flow_Cave_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Flow/Flow_Cave_3.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Ghost_Block/Ghostblock_Cave.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Ghost_Block/Ghostblock_Cave.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Moving_Block/Movingblock_Cave_135.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Moving_Block/Movingblock_Cave_135.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Moving_Block/Movingblock_Cave_190.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Moving_Block/Movingblock_Cave_190.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Moving_Block/Movingblock_Cave_40.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Moving_Block/Movingblock_Cave_40.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Moving_Block/Movingblock_Cave_80.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Moving_Block/Movingblock_Cave_80.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Spike/Spike_Base_Cave_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Spike/Spike_Base_Cave_1.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Spike/spike_cave.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Spike/spike_cave.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Blob/Blob_Cloud_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Blob/Blob_Cloud_1.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Blob/Blob_Cloud_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Blob/Blob_Cloud_2.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Blob/Blob_Cloud_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Blob/Blob_Cloud_3.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Blob/Blob_Cloud_4.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Blob/Blob_Cloud_4.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Bouncy_Block/Bouncy_Cloud_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Bouncy_Block/Bouncy_Cloud_1.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Bouncy_Block/Bouncy_Cloud_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Bouncy_Block/Bouncy_Cloud_2.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Bouncy_Block/Bouncy_Cloud_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Bouncy_Block/Bouncy_Cloud_3.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Cloud/Cloud_Cloud.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Cloud/Cloud_Cloud.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Elevator/Elevator_Cloud_135.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Elevator/Elevator_Cloud_135.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Elevator/Elevator_Cloud_190.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Elevator/Elevator_Cloud_190.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Elevator/Elevator_Cloud_40.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Elevator/Elevator_Cloud_40.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Elevator/Elevator_Cloud_80.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Elevator/Elevator_Cloud_80.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Falling_Block/Fblock_Cloud_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Falling_Block/Fblock_Cloud_1.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Falling_Block/Fblock_Cloud_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Falling_Block/Fblock_Cloud_2.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Falling_Block/Fblock_Cloud_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Falling_Block/Fblock_Cloud_3.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Floater/Cloud_Chain.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Floater/Cloud_Chain.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Floater/Floater_Boulder_Cloud.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Floater/Floater_Boulder_Cloud.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Floater/Floater_Rope_Cloud.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Floater/Floater_Rope_Cloud.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Floater/Floater_Spikey_Cloud.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Floater/Floater_Spikey_Cloud.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Ghost_Block/Ghostblock_Cloud.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Ghost_Block/Ghostblock_Cloud.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Moving_Block/MovingBlock_Cloud_135.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Moving_Block/MovingBlock_Cloud_135.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Moving_Block/MovingBlock_Cloud_190.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Moving_Block/MovingBlock_Cloud_190.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Moving_Block/MovingBlock_Cloud_40.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Moving_Block/MovingBlock_Cloud_40.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Moving_Block/MovingBlock_Cloud_80.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Moving_Block/MovingBlock_Cloud_80.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Serpent/Serpent_Cloud_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Serpent/Serpent_Cloud_1.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Serpent/Serpent_Cloud_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Serpent/Serpent_Cloud_2.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Serpent/Serpent_Fish_Cloud_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Serpent/Serpent_Fish_Cloud_1.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Serpent/Serpent_Fish_Cloud_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Serpent/Serpent_Fish_Cloud_2.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Spike/Spike_Base_Cloud_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Spike/Spike_Base_Cloud_1.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Spike/Spike_Cloud.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Spike/Spike_Cloud.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Pillars/Pillar_Cloud_100.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Pillars/Pillar_Cloud_100.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Pillars/Pillar_Cloud_150.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Pillars/Pillar_Cloud_150.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Pillars/Pillar_Cloud_250.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Pillars/Pillar_Cloud_250.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Pillars/Pillar_Cloud_300.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Pillars/Pillar_Cloud_300.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Pillars/Pillar_Cloud_50.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Pillars/Pillar_Cloud_50.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Door/door_forest_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Door/door_forest_1.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Door/door_forest_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Door/door_forest_2.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Door/Wall_Forest.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Door/Wall_Forest.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Blob/Blob_Forest_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Blob/Blob_Forest_1.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Blob/Blob_Forest_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Blob/Blob_Forest_2.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Blob/Blob_Forest_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Blob/Blob_Forest_3.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Blob/Blob_Forest_4.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Blob/Blob_Forest_4.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Bouncy_Block/Bouncy_Forest_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Bouncy_Block/Bouncy_Forest_1.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Bouncy_Block/Bouncy_Forest_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Bouncy_Block/Bouncy_Forest_2.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Bouncy_Block/Bouncy_Forest_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Bouncy_Block/Bouncy_Forest_3.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Cloud/Cloud_Forest.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Cloud/Cloud_Forest.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Elevator/Elevator_Forest_135.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Elevator/Elevator_Forest_135.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Elevator/Elevator_Forest_190.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Elevator/Elevator_Forest_190.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Elevator/Elevator_Forest_40.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Elevator/Elevator_Forest_40.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Elevator/Elevator_Forest_80.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Elevator/Elevator_Forest_80.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Falling_Block/Fblock_Forest_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Falling_Block/Fblock_Forest_1.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Falling_Block/Fblock_Forest_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Falling_Block/Fblock_Forest_2.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Falling_Block/Fblock_Forest_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Falling_Block/Fblock_Forest_3.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Firespinner/Firespinner_Base_Forest_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Firespinner/Firespinner_Base_Forest_1.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Firespinner/Firespinner_Flame_Forest_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Firespinner/Firespinner_Flame_Forest_1.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Firespinner/Firespinner_Flame_Forest_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Firespinner/Firespinner_Flame_Forest_2.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Firespinner/Firespinner_Flame_Forest_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Firespinner/Firespinner_Flame_Forest_3.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Firespinner/Firespinner_Flame_Forest_4.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Firespinner/Firespinner_Flame_Forest_4.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Floater/Floater_Buzzsaw_Forest.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Floater/Floater_Buzzsaw_Forest.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Floater/Floater_Chain_Forest.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Floater/Floater_Chain_Forest.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Floater/Floater_Spikey_Forest.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Floater/Floater_Spikey_Forest.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Ghost_Block/Ghostblock_Forest_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Ghost_Block/Ghostblock_Forest_1.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Moving_Block/Movingblock_Forest_135_v2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Moving_Block/Movingblock_Forest_135_v2.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Moving_Block/movingblock_forest_150.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Moving_Block/movingblock_forest_150.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Moving_Block/Movingblock_Forest_190_v2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Moving_Block/Movingblock_Forest_190_v2.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Moving_Block/Movingblock_Forest_40_v2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Moving_Block/Movingblock_Forest_40_v2.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Moving_Block/Movingblock_Forest_80_v2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Moving_Block/Movingblock_Forest_80_v2.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Spike/Spike_Base_Forest_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Spike/Spike_Base_Forest_1.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Spike/Spike_Forest.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Spike/Spike_Forest.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Pillars/Pillar_Forest_100.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Pillars/Pillar_Forest_100.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Pillars/Pillar_Forest_1000.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Pillars/Pillar_Forest_1000.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Pillars/Pillar_Forest_150.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Pillars/Pillar_Forest_150.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Pillars/Pillar_Forest_250.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Pillars/Pillar_Forest_250.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Pillars/Pillar_Forest_300.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Pillars/Pillar_Forest_300.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Pillars/Pillar_Forest_50.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Pillars/Pillar_Forest_50.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Pillars/Pillar_Forest_600.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Pillars/Pillar_Forest_600.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Door/door_hills_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Door/door_hills_1.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Door/door_hills_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Door/door_hills_2.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Door/Wall_Hills.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Door/Wall_Hills.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Blob/Blob_Hills_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Blob/Blob_Hills_1.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Blob/Blob_Hills_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Blob/Blob_Hills_2.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Blob/Blob_Hills_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Blob/Blob_Hills_3.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Blob/Blob_Hills_4.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Blob/Blob_Hills_4.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Bouncy_Block/Bouncy_Hills_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Bouncy_Block/Bouncy_Hills_1.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Bouncy_Block/Bouncy_Hills_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Bouncy_Block/Bouncy_Hills_2.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Bouncy_Block/Bouncy_Hills_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Bouncy_Block/Bouncy_Hills_3.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Cloud/Cloud_Hills.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Cloud/Cloud_Hills.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Elevator/Elevator_Hills_135.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Elevator/Elevator_Hills_135.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Elevator/Elevator_Hills_190.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Elevator/Elevator_Hills_190.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Elevator/Elevator_Hills_40.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Elevator/Elevator_Hills_40.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Elevator/Elevator_Hills_80.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Elevator/Elevator_Hills_80.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Falling_Block/Fblock_Hills_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Falling_Block/Fblock_Hills_1.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Falling_Block/Fblock_Hills_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Falling_Block/Fblock_Hills_2.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Falling_Block/Fblock_Hills_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Falling_Block/Fblock_Hills_3.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Firespinner/Firespinner_Base_Hills.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Firespinner/Firespinner_Base_Hills.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Firespinner/Firespinner_Flame_Hills_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Firespinner/Firespinner_Flame_Hills_1.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Firespinner/Firespinner_Flame_Hills_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Firespinner/Firespinner_Flame_Hills_2.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Firespinner/Firespinner_Flame_Hills_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Firespinner/Firespinner_Flame_Hills_3.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Firespinner/Firespinner_Flame_Hills_4.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Firespinner/Firespinner_Flame_Hills_4.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Floater/Floater_Boulder_Hills.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Floater/Floater_Boulder_Hills.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Floater/Floater_Chain_Hills.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Floater/Floater_Chain_Hills.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Floater/Floater_Rope_Hills.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Floater/Floater_Rope_Hills.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Floater/Floater_Spikey_Hills.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Floater/Floater_Spikey_Hills.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Ghost_Block/Ghostblock_Hills.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Ghost_Block/Ghostblock_Hills.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Moving_Blocks/Movingblock_Hills_135.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Moving_Blocks/Movingblock_Hills_135.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Moving_Blocks/Movingblock_Hills_190.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Moving_Blocks/Movingblock_Hills_190.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Moving_Blocks/Movingblock_Hills_40.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Moving_Blocks/Movingblock_Hills_40.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Moving_Blocks/Movingblock_Hills_80.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Moving_Blocks/Movingblock_Hills_80.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Spike/Spike_Base_Hills_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Spike/Spike_Base_Hills_1.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Spike/Spike_Hills.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Spike/Spike_Hills.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Pillars/Pillar_Hills_100.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Pillars/Pillar_Hills_100.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Pillars/Pillar_Hills_1000.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Pillars/Pillar_Hills_1000.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Pillars/Pillar_Hills_150.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Pillars/Pillar_Hills_150.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Pillars/Pillar_Hills_250.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Pillars/Pillar_Hills_250.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Pillars/Pillar_Hills_300.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Pillars/Pillar_Hills_300.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Pillars/Pillar_Hills_50.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Pillars/Pillar_Hills_50.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Pillars/Pillar_Hills_600.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Pillars/Pillar_Hills_600.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Door/door_sea_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Door/door_sea_1.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Door/door_sea_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Door/door_sea_2.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Door/Wall_Sea.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Door/Wall_Sea.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Blob/Blob_Sea_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Blob/Blob_Sea_1.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Blob/Blob_Sea_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Blob/Blob_Sea_2.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Blob/Blob_Sea_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Blob/Blob_Sea_3.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Blob/Blob_Sea_4.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Blob/Blob_Sea_4.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Bouncy_Block/Bouncy_Sea_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Bouncy_Block/Bouncy_Sea_1.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Bouncy_Block/Bouncy_Sea_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Bouncy_Block/Bouncy_Sea_2.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Bouncy_Block/Bouncy_Sea_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Bouncy_Block/Bouncy_Sea_3.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Cloud/Cloud_Sea.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Cloud/Cloud_Sea.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Elevator/Elevator_Sea_135.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Elevator/Elevator_Sea_135.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Elevator/Elevator_Sea_190.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Elevator/Elevator_Sea_190.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Elevator/Elevator_Sea_40.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Elevator/Elevator_Sea_40.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Elevator/Elevator_Sea_80.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Elevator/Elevator_Sea_80.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Falling_Block/Fblock_Sea_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Falling_Block/Fblock_Sea_1.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Falling_Block/Fblock_Sea_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Falling_Block/Fblock_Sea_2.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Falling_Block/Fblock_Sea_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Falling_Block/Fblock_Sea_3.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Firespinner/Firespinner_Flame_Sea_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Firespinner/Firespinner_Flame_Sea_1.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Firespinner/Firespinner_Flame_Sea_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Firespinner/Firespinner_Flame_Sea_2.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Firespinner/Firespinner_Flame_Sea_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Firespinner/Firespinner_Flame_Sea_3.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Firespinner/Firespinner_Flame_Sea_4.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Firespinner/Firespinner_Flame_Sea_4.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Floater/Floater_Chain_Sea.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Floater/Floater_Chain_Sea.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Floater/Floater_Spikey_Sea.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Floater/Floater_Spikey_Sea.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Floater/Floater_Spikey_Sea_v2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Floater/Floater_Spikey_Sea_v2.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Flow/Flow_Sea_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Flow/Flow_Sea_1.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Flow/Flow_Sea_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Flow/Flow_Sea_2.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Flow/Flow_Sea_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Flow/Flow_Sea_3.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Ghost_Block/Ghostblock_Sea.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Ghost_Block/Ghostblock_Sea.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Moving_Block/Movingblock_Sea_135.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Moving_Block/Movingblock_Sea_135.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Moving_Block/Movingblock_Sea_190.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Moving_Block/Movingblock_Sea_190.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Moving_Block/Movingblock_Sea_40.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Moving_Block/Movingblock_Sea_40.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Moving_Block/Movingblock_Sea_80.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Moving_Block/Movingblock_Sea_80.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Serpent/Serpent_Fish_Sea_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Serpent/Serpent_Fish_Sea_1.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Serpent/Serpent_Fish_Sea_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Serpent/Serpent_Fish_Sea_2.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Serpent/Serpent_Sea_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Serpent/Serpent_Sea_1.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Serpent/Serpent_Sea_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Serpent/Serpent_Sea_2.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Spike/Spike_Base_Sea_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Spike/Spike_Base_Sea_1.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Spike/Spike_Sea_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Spike/Spike_Sea_2.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Pillars/Pillar_Sea_100.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Pillars/Pillar_Sea_100.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Pillars/Pillar_Sea_1000.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Pillars/Pillar_Sea_1000.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Pillars/Pillar_Sea_150.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Pillars/Pillar_Sea_150.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Pillars/Pillar_Sea_250.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Pillars/Pillar_Sea_250.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Pillars/Pillar_Sea_300.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Pillars/Pillar_Sea_300.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Pillars/Pillar_Sea_50.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Pillars/Pillar_Sea_50.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Pillars/Pillar_Sea_600.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Pillars/Pillar_Sea_600.dds
+
+#begin ../ContentPC/Art/Environments/Snow.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Snow.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Background/v2/cloud_castle_layer1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Background/v2/cloud_castle_layer1.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Background/v2/cloud_castle_layer2_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Background/v2/cloud_castle_layer2_1.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Background/v2/cloud_castle_layer2_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Background/v2/cloud_castle_layer2_2.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Background/v2/cloud_castle_layer2_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Background/v2/cloud_castle_layer2_3.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Background/v2/cloud_castle_layer3_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Background/v2/cloud_castle_layer3_1.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Background/v2/cloud_castle_layer3_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Background/v2/cloud_castle_layer3_2.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Background/v2/cloud_castle_layer3_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Background/v2/cloud_castle_layer3_3.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Background/v2/cloud_castle_layer4.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Background/v2/cloud_castle_layer4.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Background/v2/cloud_castle_layer4_p2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Background/v2/cloud_castle_layer4_p2.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Background/v2/cloud_castle_layer5.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Background/v2/cloud_castle_layer5.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Background/v2/cloud_castle_layer5_p2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Background/v2/cloud_castle_layer5_p2.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Background/v2/cloud_cloud_layer1_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Background/v2/cloud_cloud_layer1_1.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Background/v2/cloud_cloud_layer1_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Background/v2/cloud_cloud_layer1_2.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Background/v2/cloud_cloud_layer1_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Background/v2/cloud_cloud_layer1_3.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Background/v2/cloud_cloud_layer1_4.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Background/v2/cloud_cloud_layer1_4.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Background/v2/cloud_cloud_layer2_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Background/v2/cloud_cloud_layer2_1.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Background/v2/cloud_cloud_layer3_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Background/v2/cloud_cloud_layer3_1.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Background/v2/cloud_cloud_layer3_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Background/v2/cloud_cloud_layer3_2.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Background/v2/cloud_cloud_layer3_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Background/v2/cloud_cloud_layer3_3.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Background/v2/cloud_cloud_layer3_4.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Background/v2/cloud_cloud_layer3_4.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Background/v2/cloud_cloud_layer3_5.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Background/v2/cloud_cloud_layer3_5.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Background/v2/cloud_cloud_layer3_6.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Background/v2/cloud_cloud_layer3_6.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Background/v3/cave_backdrop.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Background/v3/cave_backdrop.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Background/v3/cave_bottom_2_p1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Background/v3/cave_bottom_2_p1.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Background/v3/cave_bottom_2_p2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Background/v3/cave_bottom_2_p2.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Background/v3/cave_lightshafts.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Background/v3/cave_lightshafts.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Background/v3/cave_lightshafts_p2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Background/v3/cave_lightshafts_p2.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Background/v3/cave_top_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Background/v3/cave_top_1.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Background/v3/cave_top_1_p2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Background/v3/cave_top_1_p2.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Background/v3/cave_top_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Background/v3/cave_top_2.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Background/v3/cave_top_2_p2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Background/v3/cave_top_2_p2.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Background/v3/cave_backdrop_p2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Background/v3/cave_backdrop_p2.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Background/v2/forest_backtrees.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Background/v2/forest_backtrees.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Background/v2/forest_backtrees_p2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Background/v2/forest_backtrees_p2.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Background/v2/forest_clouds.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Background/v2/forest_clouds.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Background/v2/forest_foretrees.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Background/v2/forest_foretrees.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Background/v2/forest_foretrees_p2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Background/v2/forest_foretrees_p2.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Background/v3/hills_backdrop.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Background/v3/hills_backdrop.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Background/v3/hills_backdrop_p2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Background/v3/hills_backdrop_p2.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Background/v3/hills_backhills.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Background/v3/hills_backhills.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Background/v3/hills_backhills_p2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Background/v3/hills_backhills_p2.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Background/v3/hills_clouds.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Background/v3/hills_clouds.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Background/v3/hills_hill1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Background/v3/hills_hill1.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Background/v3/hills_hill2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Background/v3/hills_hill2.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Background/v3/hills_hillandtree.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Background/v3/hills_hillandtree.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Background/v3/hills_rock.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Background/v3/hills_rock.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Background/v3/hills_plants_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Background/v3/hills_plants_1.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Background/v3/hills_plants_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Background/v3/hills_plants_2.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Background/v3/hills_plants_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Background/v3/hills_plants_3.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Background/v3/hills_plants_4.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Background/v3/hills_plants_4.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Background/v3/hills_plants_5.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Background/v3/hills_plants_5.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Background/v3/hills_plants_6.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Background/v3/hills_plants_6.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Background/v2/sea_behind_water_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Background/v2/sea_behind_water_1.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Background/v2/sea_behind_water_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Background/v2/sea_behind_water_2.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Background/v2/sea_behind_water_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Background/v2/sea_behind_water_3.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Background/v2/sea_clouds.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Background/v2/sea_clouds.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Background/v2/sea_rock_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Background/v2/sea_rock_1.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Background/v2/sea_rock_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Background/v2/sea_rock_2.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Background/v2/sea_rock_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Background/v2/sea_rock_3.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Background/v2/sea_rock_4.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Background/v2/sea_rock_4.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Background/v2/sea_rock_5.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Background/v2/sea_rock_5.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Background/v2/sea_seamonster.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Background/v2/sea_seamonster.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Background/v2/sea_water_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Background/v2/sea_water_1.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Background/v2/sea_water_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Background/v2/sea_water_2.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Background/v2/castle_chandelier_close.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Background/v2/castle_chandelier_close.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Background/v2/castle_chandelier_far.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Background/v2/castle_chandelier_far.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Background/v2/castle_lava.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Background/v2/castle_lava.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Background/v2/castle_pillar.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Background/v2/castle_pillar.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Background/v2/castle_wall.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Background/v2/castle_wall.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Background/v2/castle_wall_p2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Background/v2/castle_wall_p2.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Background/v2/Castle_Window_Center_Frame.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Background/v2/Castle_Window_Center_Frame.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Background/v2/Castle_Window_Center_Mask.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Background/v2/Castle_Window_Center_Mask.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Background/v2/Castle_Window_Left_Frame.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Background/v2/Castle_Window_Left_Frame.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Background/v2/Castle_Window_Left_Mask.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Background/v2/Castle_Window_Left_Mask.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Background/v2/Castle_Window_Right_Frame.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Background/v2/Castle_Window_Right_Frame.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Background/v2/Castle_Window_Right_Mask.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Background/v2/Castle_Window_Right_Mask.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Background/v2/Castle_Backdrop_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Background/v2/Castle_Backdrop_2.dds
+
+#begin ../ContentPC/Art/Bob/Accesories/Spaceship_Paper.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Accesories/Spaceship_Paper.dds
+
+#begin ../ContentPC/Art/Menu/Icons/Upgrades/Icon_FireSpinner.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Icons/Upgrades/Icon_FireSpinner.dds
+
+#begin ../ContentPC/Art/Menu/Icons/Upgrades/Icon_Laser.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Icons/Upgrades/Icon_Laser.dds
+
+#begin ../ContentPC/Art/Coins/Checkpoint_v2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/Checkpoint_v2.dds
+
+#begin ../ContentPC/Art/Bob/Accesories/SingleWing.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Accesories/SingleWing.dds
+
+#begin ../ContentPC/Art/Menu/Icons/Icon_Checkpoint_v2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Icons/Icon_Checkpoint_v2.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Laser/Laser_Castle.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Laser/Laser_Castle.dds
+
+#begin ../ContentPC/Art/Menu/Powerups/Powerup_Computer.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Powerups/Powerup_Computer.dds
+
+#begin ../ContentPC/Art/Menu/Powerups/Powerup_Path.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Powerups/Powerup_Path.dds
+
+#begin ../ContentPC/Art/Menu/Powerups/Powerup_Slowmo.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Powerups/Powerup_Slowmo.dds
+
+#begin ../ContentPC/Art/Menu/Score/Stopwatch_Black.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Score/Stopwatch_Black.dds
+
+#begin ../ContentPC/Art/Menu/Score/Bob_Dead.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Score/Bob_Dead.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Laser/Laser_Cloud.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Laser/Laser_Cloud.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Obstacles/Laser/Laser_Hills.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Obstacles/Laser/Laser_Hills.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Laser/Laser_Forest.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Laser/Laser_Forest.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Laser/Laser_Sea.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Laser/Laser_Sea.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Obstacles/Laser/Laser_Cave.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Obstacles/Laser/Laser_Cave.dds
+
+#begin ../ContentPC/Art/Menu/Icons/Hero/HeroIcon_Random.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Icons/Hero/HeroIcon_Random.dds
+
+#begin ../ContentPC/Art/Menu/Icons/Hero/HeroIcon_Jetman.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Icons/Hero/HeroIcon_Jetman.dds
+
+#begin ../ContentPC/Art/Title/BlackSwipe_Vertical.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Title/BlackSwipe_Vertical.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00000.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00000.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00001.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00001.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00002.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00002.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00003.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00003.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00004.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00004.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00005.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00005.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00006.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00006.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00007.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00007.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00008.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00008.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00009.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00009.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00010.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00010.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00011.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00011.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00012.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00012.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00013.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00013.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00014.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00014.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00015.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00015.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00016.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00016.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00017.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00017.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00018.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00018.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00019.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00019.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00020.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00020.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00021.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00021.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00022.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00022.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00023.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00023.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00024.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00024.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00025.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00025.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00026.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00026.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00027.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00027.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00028.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00028.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00029.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00029.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00030.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00030.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00031.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00031.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00032.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00032.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00033.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00033.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00034.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00034.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00035.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00035.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00036.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00036.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00037.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00037.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00038.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00038.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00039.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00039.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00040.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00040.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00041.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00041.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00042.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00042.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00043.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00043.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00044.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00044.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00045.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00045.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00046.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00046.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00047.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00047.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00048.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00048.dds
+
+#begin ../ContentPC/Art/Coins/CoinShimmer/Coin_00049.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Coins/CoinShimmer/Coin_00049.dds
+
+#begin ../ContentPC/Art/Menu/Backplates/backplate_1230x740.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Backplates/backplate_1230x740.dds
+
+#begin ../ContentPC/Art/Title/Categories/Arcade/Arcade_Box.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Title/Categories/Arcade/Arcade_Box.dds
+
+#begin ../ContentPC/Art/Title/Categories/Arcade/Arcade_BoxLeft.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Title/Categories/Arcade/Arcade_BoxLeft.dds
+
+#begin ../ContentPC/Art/Menu/CharacterMenu/Arrow_Left.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/CharacterMenu/Arrow_Left.dds
+
+#begin ../ContentPC/Art/Menu/CharacterMenu/Arrow_Right.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/CharacterMenu/Arrow_Right.dds
+
+#begin ../ContentPC/Art/Menu/BackArrow2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/BackArrow2.dds
+
+#begin ../ContentPC/Art/Bob/Cart/Bob_Cart_Duck_0001.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Cart/Bob_Cart_Duck_0001.dds
+
+#begin ../ContentPC/Art/Bob/Cart/Bob_Cart_Jump_0001.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Cart/Bob_Cart_Jump_0001.dds
+
+#begin ../ContentPC/Art/Bob/Cart/Bob_Cart_Stand_0001.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Cart/Bob_Cart_Stand_0001.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Serpent/Serpent_Fish_Forest_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Serpent/Serpent_Fish_Forest_1.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Serpent/Serpent_Fish_Forest_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Serpent/Serpent_Fish_Forest_2.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Serpent/Serpent_Forest_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Serpent/Serpent_Forest_1.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Obstacles/Serpent/Serpent_Forest_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Obstacles/Serpent/Serpent_Forest_2.dds
+
+#begin ../ContentPC/Art/Old_Art_Holdover/blob2_body.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Old_Art_Holdover/blob2_body.dds
+
+#begin ../ContentPC/Art/Old_Art_Holdover/BlobGoo.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Old_Art_Holdover/BlobGoo.dds
+
+#begin ../ContentPC/Art/Old_Art_Holdover/BlobGoo2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Old_Art_Holdover/BlobGoo2.dds
+
+#begin ../ContentPC/Art/Old_Art_Holdover/BlobGoo3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Old_Art_Holdover/BlobGoo3.dds
+
+#begin ../ContentPC/Art/Old_Art_Holdover/BlobGoo4.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Old_Art_Holdover/BlobGoo4.dds
+
+#begin ../ContentPC/Art/Old_Art_Holdover/BlobGoo5.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Old_Art_Holdover/BlobGoo5.dds
+
+#begin ../ContentPC/Art/Old_Art_Holdover/blue_small.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Old_Art_Holdover/blue_small.dds
+
+#begin ../ContentPC/Art/Old_Art_Holdover/checkpoint3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Old_Art_Holdover/checkpoint3.dds
+
+#begin ../ContentPC/Art/Old_Art_Holdover/CoinBlue.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Old_Art_Holdover/CoinBlue.dds
+
+#begin ../ContentPC/Art/Old_Art_Holdover/Fading_Block.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Old_Art_Holdover/Fading_Block.dds
+
+#begin ../ContentPC/Art/Old_Art_Holdover/FallingBlock1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Old_Art_Holdover/FallingBlock1.dds
+
+#begin ../ContentPC/Art/Old_Art_Holdover/FallingBlock2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Old_Art_Holdover/FallingBlock2.dds
+
+#begin ../ContentPC/Art/Old_Art_Holdover/Score_Screen_Grey.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Old_Art_Holdover/Score_Screen_Grey.dds
+
+#begin ../ContentPC/Art/Old_Art_Holdover/SpikeyGuy.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Old_Art_Holdover/SpikeyGuy.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Obstacles/Firespinner/firespinner_gear_dkpurp.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Obstacles/Firespinner/firespinner_gear_dkpurp.dds
+
+#begin ../ContentPC/Movies/LogoSalad.wmv
+/importer:WmvImporter
+/processor:VideoProcessor
+/build:../ContentPC/Movies/LogoSalad.wmv
+
+#begin ../ContentPC/Art/Old_Art_Holdover/blob2_lwing.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Old_Art_Holdover/blob2_lwing.dds
+
+#begin ../ContentPC/Art/Old_Art_Holdover/blob2_rwing.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Old_Art_Holdover/blob2_rwing.dds
+
+#begin ../ContentPC/Art/Old_Art_Holdover/cloud1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Old_Art_Holdover/cloud1.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Serpent/SerpentHead_Castle_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Serpent/SerpentHead_Castle_1.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Serpent/SerpentHead_Castle_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Serpent/SerpentHead_Castle_2.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Pendulum/Pendulum_Icon_Castle.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Pendulum/Pendulum_Icon_Castle.dds
+
+#begin ../ContentPC/Art/Environments/Castle/Obstacles/Flow/Flow_Icon_Castle.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Castle/Obstacles/Flow/Flow_Icon_Castle.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Background/v3/cave_bottom_1_p2_trim1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Background/v3/cave_bottom_1_p2_trim1.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Background/v3/cave_bottom_1_p2_trim2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Background/v3/cave_bottom_1_p2_trim2.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Background/v3/cave_bottom_1_trim1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Background/v3/cave_bottom_1_trim1.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Background/v3/cave_bottom_1_trim2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Background/v3/cave_bottom_1_trim2.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Background/v2/forest_mid_p2_trim.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Background/v2/forest_mid_p2_trim.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Background/v2/forest_mid_trim.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Background/v2/forest_mid_trim.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Background/v2/forest_backhills_p2_trim.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Background/v2/forest_backhills_p2_trim.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Background/v2/forest_backhills_trim.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Background/v2/forest_backhills_trim.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Background/v3/hills_backcastles_p2_trim.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Background/v3/hills_backcastles_p2_trim.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Background/v3/hills_backcastles_trim.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Background/v3/hills_backcastles_trim.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Background/v3/hills_backhills2_p2_trim.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Background/v3/hills_backhills2_p2_trim.dds
+
+#begin ../ContentPC/Art/Environments/Hills/Background/v3/hills_backhills2_trim.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Hills/Background/v3/hills_backhills2_trim.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Pillars/Pillar_Cave_100.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Pillars/Pillar_Cave_100.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Pillars/Pillar_Cave_1000.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Pillars/Pillar_Cave_1000.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Pillars/Pillar_Cave_150.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Pillars/Pillar_Cave_150.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Pillars/Pillar_Cave_250.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Pillars/Pillar_Cave_250.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Pillars/Pillar_Cave_300.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Pillars/Pillar_Cave_300.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Pillars/Pillar_Cave_50.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Pillars/Pillar_Cave_50.dds
+
+#begin ../ContentPC/Art/Environments/Cave/Pillars/Pillar_Cave_600.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cave/Pillars/Pillar_Cave_600.dds
+
+#begin ../ContentPC/Art/Title/Title_Trim.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Title/Title_Trim.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Duck_0000.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Duck_0000.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Jump_0000.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Jump_0000.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Jump_0001.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Jump_0001.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Jump_0002.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Jump_0002.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Jump_0003.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Jump_0003.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Jump_0004.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Jump_0004.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Jump_0005.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Jump_0005.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Land_0000.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Land_0000.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Land_0001.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Land_0001.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Land_0002.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Land_0002.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Land_0003.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Land_0003.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Land_0004.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Land_0004.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Land_0005.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Land_0005.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0000.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0000.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0001.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0001.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0002.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0002.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0003.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0003.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0004.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0004.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0005.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0005.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0006.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0006.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0007.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0007.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0008.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0008.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0009.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0009.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0010.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0010.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0011.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0011.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0012.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0012.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0013.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0013.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0014.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0014.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0015.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0015.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0016.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0016.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0017.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0017.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0018.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0018.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0019.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0019.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0020.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0020.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0021.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0021.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0022.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0022.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0023.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0023.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0024.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0024.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0025.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0025.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0026.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0026.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0027.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0027.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0028.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0028.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0029.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0029.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0030.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0030.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0031.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0031.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0032.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0032.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0033.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0033.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0034.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0034.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0035.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0035.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0036.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0036.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0037.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0037.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0038.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0038.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0039.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0039.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0040.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0040.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0041.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0041.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0042.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0042.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0043.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0043.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0044.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0044.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0045.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0045.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0046.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0046.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0047.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Box_Stand_0047.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Horse_0000.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Horse_0000.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Horse_0001.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Horse_0001.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Horse_0002.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Horse_0002.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Jump_0001.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Jump_0001.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Jump_0002.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Jump_0002.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Jump_0003.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Jump_0003.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Jump_0004.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Jump_0004.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0001.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0001.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0002.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0002.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0003.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0003.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0004.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0004.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0005.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0005.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0006.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0006.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0007.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0007.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0008.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0008.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0009.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0009.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0010.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0010.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0011.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0011.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0012.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0012.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0013.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0013.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0014.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0014.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0015.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0015.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0016.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0016.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0017.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0017.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0018.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0018.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0019.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0019.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0020.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0020.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0021.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0021.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0022.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0022.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0023.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0023.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0024.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Run_0024.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_StandtoDuck_0003.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_StandtoDuck_0003.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0001.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0001.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0002.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0002.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0003.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0003.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0004.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0004.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0005.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0005.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0006.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0006.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0007.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0007.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0008.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0008.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0009.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0009.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0010.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0010.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0011.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0011.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0012.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0012.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0013.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0013.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0014.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0014.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0015.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0015.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0016.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0016.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0017.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0017.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0018.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0018.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0019.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0019.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0020.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0020.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0021.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0021.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0022.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0022.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0023.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0023.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0024.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0024.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0025.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0025.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0026.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0026.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0027.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0027.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0028.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0028.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0029.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0029.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0030.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0030.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0031.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0031.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0032.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0032.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0033.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0033.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0034.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0034.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0035.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0035.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0036.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0036.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0037.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0037.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0038.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0038.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0039.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0039.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0040.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0040.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0041.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0041.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0042.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0042.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0043.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0043.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0044.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0044.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0045.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0045.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0046.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0046.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0047.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0047.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0048.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Stand_0048.dds
+
+#begin ../ContentPC/Art/Menu/Icons/Upgrades/Icon_Fireball.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Icons/Upgrades/Icon_Fireball.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/hat_afro.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/hat_afro.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/hat_bubble.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/hat_bubble.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/LeftHorn.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/LeftHorn.dds
+
+#begin ../ContentPC/Art/HeroItems/Hats/RightHorn.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/HeroItems/Hats/RightHorn.dds
+
+#begin ../ContentPC/Sound/ExtraLifeSound.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/ExtraLifeSound.wav
+
+#begin ../ContentPC/Sound/PerfectSound.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/PerfectSound.wav
+
+#begin ../ContentPC/Sound/HeroUnlockedSound.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/HeroUnlockedSound.wav
+
+#begin ../ContentPC/Sound/BouncyJump.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/BouncyJump.wav
+
+#begin ../ContentPC/Sound/BouncyJump_Small.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:../ContentPC/Sound/BouncyJump_Small.wav
+
+#begin ../ContentPC/Art/Bob/Cart/CartAlone.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Cart/CartAlone.dds
+
+#begin ../ContentPC/Art/Bob/Cart/CartWheel.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Cart/CartWheel.dds
+
+#begin ../ContentPC/Art/Effects/Sparkle.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Effects/Sparkle.dds
+
+#begin ../ContentPC/Art/Effects/CoinCollect.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Effects/CoinCollect.dds
+
+#begin ../ContentPC/Art/Bob/Cart/CartIcon.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Cart/CartIcon.dds
+
+#begin ../ContentPC/Art/Menu/Icons/Upgrades/SpikeIcon.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Icons/Upgrades/SpikeIcon.dds
+
+#begin ../ContentPC/Art/Menu/Icons/Hero/HeroIcon_Custom.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/Icons/Hero/HeroIcon_Custom.dds
+
+#begin ../ContentPC/Art/Old_Art_Holdover/BlobGoo6.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Old_Art_Holdover/BlobGoo6.dds
+
+#begin ../ContentPC/Art/Old_Art_Holdover/BlobGoo7.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Old_Art_Holdover/BlobGoo7.dds
+
+#begin ../ContentPC/Art/Old_Art_Holdover/BlobGoo8.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Old_Art_Holdover/BlobGoo8.dds
+
+#begin ../ContentPC/Art/Title/CopyRightSymbol.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Title/CopyRightSymbol.dds
+
+#begin ../ContentPC/Art/Bob/FacialHair/Goatee_Black.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/FacialHair/Goatee_Black.dds
+
+#begin ../ContentPC/Art/Bob/Bob_Trimmed/Bob_Dead_0001.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Bob/Bob_Trimmed/Bob_Dead_0001.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Fire_Spinner/Firespinner_Base_Cloud.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Fire_Spinner/Firespinner_Base_Cloud.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Fire_Spinner/Firespinner_Flame_Cloud_1.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Fire_Spinner/Firespinner_Flame_Cloud_1.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Fire_Spinner/Firespinner_Flame_Cloud_2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Fire_Spinner/Firespinner_Flame_Cloud_2.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Fire_Spinner/Firespinner_Flame_Cloud_3.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Fire_Spinner/Firespinner_Flame_Cloud_3.dds
+
+#begin ../ContentPC/Art/Environments/Cloud/Obstacles/Fire_Spinner/Firespinner_Flame_Cloud_4.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Cloud/Obstacles/Fire_Spinner/Firespinner_Flame_Cloud_4.dds
+
+#begin ../ContentPC/Art/Environments/Forest/Background/v2/forest_sky.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Forest/Background/v2/forest_sky.dds
+
+#begin ../ContentPC/Art/Environments/Rain.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Rain.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Background/v2/sea_backdrop.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Background/v2/sea_backdrop.dds
+
+#begin ../ContentPC/Art/Environments/Sea/Background/v2/sea_backdrop_p2.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Environments/Sea/Background/v2/sea_backdrop_p2.dds
+
+#begin ../ContentPC/Art/Title/Categories/Arcade/Scene_Kobbler.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Title/Categories/Arcade/Scene_Kobbler.dds
+
+#begin ../ContentPC/Art/Title/Categories/Arcade/Scene_Kobbler_Blur.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Title/Categories/Arcade/Scene_Kobbler_Blur.dds
+
+#begin ../ContentPC/Art/Title/Categories/Story/Scene_Princess.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Title/Categories/Story/Scene_Princess.dds
+
+#begin ../ContentPC/Art/Menu/CharacterMenu/CharSelect.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Menu/CharacterMenu/CharSelect.dds
+
+#begin ../ContentPC/Fonts/Grobold_Japanese.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Fonts/Grobold_Japanese.dds
+
+#begin ../ContentPC/Shaders/Text_NoOutline.fx
+/importer:EffectImporter
+/processor:EffectProcessor
+/build:../ContentPC/Shaders/Text_NoOutline.fx
+
+#begin ../ContentPC/Shaders/Text_ThinOutline.fx
+/importer:EffectImporter
+/processor:EffectProcessor
+/build:../ContentPC/Shaders/Text_ThinOutline.fx
+
+#begin ../ContentPC/Shaders/Text_ThickOutline.fx
+/importer:EffectImporter
+/processor:EffectProcessor
+/build:../ContentPC/Shaders/Text_ThickOutline.fx
+
+#begin ../ContentPC/Fonts/Grobold_Western.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Fonts/Grobold_Western.dds
+
+#begin ../ContentPC/Art/Title/Title_Blur.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Title/Title_Blur.dds
+
+#begin ../ContentPC/Art/Title/Title_Screen.dds
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:../ContentPC/Art/Title/Title_Screen.dds
+
+#begin ../ContentPC/Movies/Cutscene_1.wmv
+/importer:WmvImporter
+/processor:VideoProcessor
+/build:../ContentPC/Movies/Cutscene_1.wmv
+
+#begin ../ContentPC/Movies/Cutscene_2.wmv
+/importer:WmvImporter
+/processor:VideoProcessor
+/build:../ContentPC/Movies/Cutscene_2.wmv
+
+#begin ../ContentPC/Movies/Cutscene_3.wmv
+/importer:WmvImporter
+/processor:VideoProcessor
+/build:../ContentPC/Movies/Cutscene_3.wmv
+
+#begin ../ContentPC/Movies/Cutscene_4.wmv
+/importer:WmvImporter
+/processor:VideoProcessor
+/build:../ContentPC/Movies/Cutscene_4.wmv
+
+#begin ../ContentPC/Movies/Cutscene_5.wmv
+/importer:WmvImporter
+/processor:VideoProcessor
+/build:../ContentPC/Movies/Cutscene_5.wmv
+
+#begin ../ContentPC/Movies/Cutscene_6.wmv
+/importer:WmvImporter
+/processor:VideoProcessor
+/build:../ContentPC/Movies/Cutscene_6.wmv
+
+#begin ../ContentPC/Movies/LogoSalad_ESRB.wmv
+/importer:WmvImporter
+/processor:VideoProcessor
+/build:../ContentPC/Movies/LogoSalad_ESRB.wmv
+
+#begin ../ContentPC/Movies/Credits_PC.wmv
+/importer:WmvImporter
+/processor:VideoProcessor
+/build:../ContentPC/Movies/Credits_PC.wmv

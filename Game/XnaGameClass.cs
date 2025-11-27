@@ -12,7 +12,7 @@ using Microsoft.Xna.Framework.Audio;
 using Microsoft.Xna.Framework.Content;
 #if PC_VERSION
 #elif XBOX || XBOX_SIGNIN
-using Microsoft.Xna.Framework.GamerServices;
+//using Microsoft.Xna.Framework.GamerServices;
 #endif
 using Microsoft.Xna.Framework.Graphics;
 using Microsoft.Xna.Framework.Input;
@@ -47,7 +47,7 @@ namespace CloudberryKingdom
 
 #if PC_VERSION
 #elif XBOX || XBOX_SIGNIN
-            Components.Add(new GamerServicesComponent(this));
+            //Components.Add(new GamerServicesComponent(this));
 #endif
             Content.RootDirectory = "Content";
         }
